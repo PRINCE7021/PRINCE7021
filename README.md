@@ -109,6 +109,11 @@ I am **Prince Singh**, a B.Tech Computer Science & Engineering undergraduate (`2
   <img src="https://streak-stats.demolab.com?user=PRINCE7021&theme=tokyonight&hide_border=true&background=1a1b27&ring=10b981&fire=10b981&currStreakLabel=70a5fd" alt="GitHub Streak Statistics" />
 </a>
 
+<br/><br/>
+
+[![Quickdraw](https://img.shields.io/badge/Achievement-Quickdraw-F59E0B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRINCE7021?tab=achievements)
+[![YOLO](https://img.shields.io/badge/Achievement-YOLO-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRINCE7021?tab=achievements)
+
 </div>
 
 ---
