@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0d9488,100:059669&height=190&section=header&text=Prince%20Singh&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Full-Stack%20Developer%20%7C%20DSA%20%26%20Machine%20Learning&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Prince Singh Banner" />
+<img src="./assets/header.svg" width="100%" alt="Prince Singh Banner" />
 
 <br/>
 
@@ -12,6 +12,7 @@
 [![GitHub Profile](https://img.shields.io/badge/GitHub-PRINCE7021-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRINCE7021)
 [![Email](https://img.shields.io/badge/Email-singh2007prince%40gmail.com-059669?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singh2007prince@gmail.com)
 [![Location](https://img.shields.io/badge/Navi%20Mumbai-India-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/PRINCE7021)
+![Profile Views](https://komarev.com/ghpvc/?username=PRINCE7021&style=for-the-badge&color=10b981&label=PROFILE+VIEWS)
 
 </div>
 
@@ -76,16 +77,16 @@ I'm **Prince Singh**, a B.Tech Computer Science & Engineering student (`2025–2
 <div align="center">
 
 <a href="https://github.com/PRINCE7021">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=PRINCE7021&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=10b981&icon_color=38bdf8&text_color=e2e8f0" alt="Prince Singh GitHub Stats" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PRINCE7021&theme=tokyonight" alt="Prince Singh GitHub Stats" />
 </a>
 <a href="https://github.com/PRINCE7021">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRINCE7021&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=10b981&text_color=e2e8f0" alt="Top Languages" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PRINCE7021&theme=tokyonight" alt="Top Languages" />
 </a>
 
 <br/>
 
 <a href="https://github.com/PRINCE7021">
-  <img src="https://streak-stats.demolab.com?user=PRINCE7021&theme=tokyonight&hide_border=true&background=0f172a&ring=10b981&fire=10b981&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=PRINCE7021&theme=tokyonight&hide_border=true&background=1a1b27&ring=10b981&fire=10b981&currStreakLabel=70a5fd" alt="GitHub Streak" />
 </a>
 
 </div>
@@ -99,5 +100,5 @@ I'm **Prince Singh**, a B.Tech Computer Science & Engineering student (`2025–2
 - 📍 **Location:** Kharghar, Navi Mumbai, India
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:0d9488,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
 </div>
