@@ -1,21 +1,22 @@
-<div align="center">
+<h1 align="center">👋 Hey, I'm Prince Singh</h1>
 
-### Hey, I'm Prince Singh
+<h3 align="center"><code>prince@github ~ $ whoami</code></h3>
 
-`prince@navi-mumbai ~ $ whoami`
+<p align="center">
+  <img src="assets/ascii-art.svg" width="42%" alt="Shaded ASCII developer portrait" />&nbsp;
+  <img src="assets/terminal-info.svg" width="55%" alt="Prince Singh macOS terminal profile summary" />
+</p>
 
-<br />
+<h3 align="center"><code>prince@github ~ $ links</code></h3>
 
-<img src="assets/terminal-card.svg" width="100%" alt="Prince Singh fastfetch terminal card displaying engineering stack and shipped projects" />
-
-<br />
-
-`prince@navi-mumbai ~ $ links`
-
-<br />
-
-[![GitHub](https://img.shields.io/badge/GitHub-PRINCE7021-0D1117?style=flat-square&labelColor=161B22&logo=github&logoColor=E6EDF3)](https://github.com/PRINCE7021)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prince%20Singh-0D1117?style=flat-square&labelColor=161B22&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/prince-singh-5a5b2339b)
-[![Email](https://img.shields.io/badge/Email-singh2007prince%40gmail.com-0D1117?style=flat-square&labelColor=161B22&logo=gmail&logoColor=10B981)](mailto:singh2007prince@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://github.com/PRINCE7021">
+    <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=F0F6FC" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/prince-singh-5a5b2339b">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:singh2007prince@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>

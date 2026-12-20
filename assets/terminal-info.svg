@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" width="100%" fill="none" role="img" aria-label="Prince Singh macOS terminal profile summary">
+  <defs>
+    <clipPath id="termInfoClip">
+      <rect x="0.5" y="0.5" width="499" height="359" rx="10"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      .key { font-size: 13.5px; font-weight: 700; fill: #38BDF8; }
+      .val { font-size: 13.5px; font-weight: 500; fill: #F0F6FC; }
+      .sec { font-size: 14px; font-weight: 700; fill: #10B981; }
+      .proj { font-size: 13.5px; font-weight: 500; fill: #F0F6FC; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#termInfoClip)">
+    <!-- Terminal Background -->
+    <rect width="500" height="360" fill="#0D1117"/>
+
+    <!-- macOS Title Bar -->
+    <rect x="0" y="0" width="500" height="36" fill="#161B22"/>
+    <line x1="0" y1="36.5" x2="500" y2="36.5" stroke="#30363D" stroke-width="1"/>
+    <circle cx="22" cy="18" r="5.5" fill="#FF5F56"/>
+    <circle cx="42" cy="18" r="5.5" fill="#FFBD2E"/>
+    <circle cx="62" cy="18" r="5.5" fill="#27C93F"/>
+    <text x="250" y="22.5" text-anchor="middle" class="mono" font-size="13" fill="#8B949E">prince@github</text>
+
+    <!-- Identity Block -->
+    <text x="24" y="63" class="mono key">Name</text>
+    <text x="122" y="63" class="mono val" font-weight="700">Prince Singh</text>
+
+    <text x="24" y="85" class="mono key">Focus</text>
+    <text x="122" y="85" class="mono val">C++ Systems • Applied ML</text>
+
+    <text x="24" y="107" class="mono key">Edu</text>
+    <text x="122" y="107" class="mono val">B.Tech CSE, ITM Skills Univ.</text>
+
+    <!-- Stack Section -->
+    <text x="24" y="136" class="mono sec">— Stack</text>
+
+    <text x="24" y="158" class="mono key">Languages</text>
+    <text x="122" y="158" class="mono val">C++20 • Python • Java • JS • SQL</text>
+
+    <text x="24" y="180" class="mono key">ML / Data</text>
+    <text x="122" y="180" class="mono val">pandas • scikit-learn • Streamlit</text>
+
+    <text x="24" y="202" class="mono key">Web / DB</text>
+    <text x="122" y="202" class="mono val">Node.js • MongoDB • Vercel • Render</text>
+
+    <!-- Projects Section -->
+    <text x="24" y="231" class="mono sec">— Projects</text>
+
+    <text x="24" y="253" class="mono proj"><tspan fill="#38BDF8">• </tspan>ML-Major-Project</text>
+    <text x="24" y="274" class="mono proj"><tspan fill="#38BDF8">• </tspan>C-FinalProject</text>
+    <text x="24" y="295" class="mono proj"><tspan fill="#38BDF8">• </tspan>dsa-cpp-vault</text>
+    <text x="24" y="316" class="mono proj"><tspan fill="#38BDF8">• </tspan>DSA-Expression-Calculator</text>
+    <text x="24" y="337" class="mono proj"><tspan fill="#38BDF8">• </tspan>PaySphere-KYC-Prompt-Engineering</text>
+  </g>
+
+  <!-- Subtle 1px Border -->
+  <rect x="0.5" y="0.5" width="499" height="359" rx="10" stroke="#30363D" stroke-width="1"/>
+</svg>
